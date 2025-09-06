@@ -1,0 +1,23 @@
+{
+  "name": "FNF-AYED-ENGINE",
+  "version": "0.14.28",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "build": "lix lime build windows -minify",
+    "build-hl": "lix lime test hl",
+    "start": "npx -p hf-scripts startup",
+    "dev": "npm run start",
+    "comp-server": "npx -p hf-scripts comp-server"
+  },
+  "dependencies": {
+    "hf-scripts": "^0.5.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
